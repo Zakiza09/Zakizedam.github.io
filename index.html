@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>زدام زكرياء عبد الحق | موقعي الشخصي</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Cairo', sans-serif;
+      background-color: #fff;
+      color: #111;
+      line-height: 1.8;
+      scroll-behavior: smooth;
+    }
+    header {
+      background-color: #ffcc00;
+      color: #000;
+      text-align: center;
+      padding: 80px 20px;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; color: #333; }
+    .cv-button {
+      background-color: #000;
+      color: #ffcc00;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      margin-top: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .cv-button:hover { background-color: #fff; color: #000; border: 2px solid #000; }
+    section {
+      padding: 70px 20px;
+      max-width: 900px;
+      margin: auto;
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 1s ease;
+    }
+    section.visible { opacity: 1; transform: translateY(0); }
+    h2 {
+      color: #000;
+      border-right: 5px solid #ffcc00;
+      padding-right: 10px;
+      margin-bottom: 20px;
+      animation: slideRight 1s ease;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .service {
+      background-color: #f9f9f9;
+      border: 1px solid #eee;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .service:hover { transform: translateY(-5px); box-shadow: 0 6px 12px rgba(0,0,0,0.15); }
+    .social-links { margin-top: 40px; text-align: center; animation: fadeInUp 1s ease-in-out; }
+    .social-links a {
+      display: inline-block;
+      margin: 0 10px;
+      color: #000;
+      background-color: #ffcc00;
+      padding: 12px;
+      border-radius: 50%;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+    .social-links a:hover { background-color: #000; color: #ffcc00; }
+    footer {
+      background-color: #000;
+      color: #fff;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    footer a { color: #ffcc00; text-decoration: none; font-weight: bold; }
+    footer a:hover { text-decoration: underline; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes slideRight { from { opacity: 0; transform: translateX(50px); } to { opacity: 1; transform: translateX(0); } }
+    @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>مرحبًا، أنا <span style="color:#000;">زدام زكرياء عبد الحق</span></h1>
+    <p>مصور فوتوغرافي وصانع فيديوهات محترف</p>
+    <button class="cv-button" onclick="window.open('cv.pdf', '_blank')">📄 تحميل السيرة الذاتية</button>
+  </header>
+
+  <section id="about">
+    <h2>من أنا</h2>
+    <p>
+      أنا زدام زكرياء عبد الحق، مصور فوتوغرافي وصانع محتوى بصري محترف.  
+      أعمل بشغف على تحويل اللحظات إلى صور وفيديوهات تنبض بالحياة، وأسعى من خلال عملي إلى نقل الجمال والمعاني الإنسانية بعدسة فنية راقية.  
+      أحب تطوير مهاراتي في التصوير، المونتاج، والتعليق الصوتي لإيصال الفكرة بأجمل صورة.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>ما أقدّمه</h2>
+    <div class="services">
+      <div class="service"><h3>📸 صور وفيديوهات احترافية</h3><p>تصوير احترافي يبرز الجمال في كل لحظة وينقل القصة من خلال العدسة.</p></div>
+      <div class="service"><h3>🎬 مونتاج الفيديو</h3><p>مونتاج احترافي للفيديوهات بمؤثرات بصرية وصوتية جذابة تلامس الإبداع.</p></div>
+      <div class="service"><h3>🎤 تعليق صوتي</h3><p>تسجيل صوتي احترافي بصوت واضح ومعبّر يناسب الإعلانات والمحتوى المرئي.</p></div>
+    </div>
+  </section>
+
+  <div class="social-links">
+    <a href="https://wa.me/213698547738" target="_blank" title="واتساب">📱</a>
+    <a href="https://www.instagram.com/zaki_zedamm?igsh=YmFzd2pmZXp3azkx" target="_blank" title="إنستغرام">📸</a>
+    <a href="https://www.facebook.com/share/1A12RuTo5a/" target="_blank" title="فيسبوك">👍</a>
+  </div>
+
+  <footer>
+    <p>تواصل معي عبر <a href="mailto:abdelhakzedam@gmail.com">abdelhakzedam@gmail.com</a></p>
+    <p>© 2025 جميع الحقوق محفوظة | زدام زكرياء عبد الحق</p>
+  </footer>
+
+  <script>
+    const sections = document.querySelectorAll("section");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add("visible"); } });
+    }, { threshold: 0.2 });
+    sections.forEach(sec => observer.observe(sec));
+  </script>
+</body>
+</html>
